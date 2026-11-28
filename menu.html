@@ -24,7 +24,51 @@
 
   main{max-width:760px;margin:auto;padding:20px 16px calc(40px + env(safe-area-inset-bottom,0px))}
 
-  /* KATEGORİ KARELERİ */
+  .camp-sec{margin-bottom:22px;border-radius:var(--radius);padding:14px;background:linear-gradient(135deg,#7c2d12 0%,#b45309 60%,#f59e0b 100%);box-shadow:0 10px 26px -10px rgba(245,158,11,.55)}
+  .camp-h{display:flex;align-items:center;gap:8px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#fff;font-size:17px;margin:2px 2px 12px;text-shadow:0 1px 3px rgba(0,0,0,.4)}
+  .camp-card{display:flex;justify-content:space-between;align-items:center;gap:12px;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:12px 14px;margin-bottom:8px;color:#fff}
+  .camp-card:last-child{margin-bottom:0}
+  .camp-card .cb{min-width:0;flex:1}
+  .camp-card .cn{font-weight:700;font-size:16px;line-height:1.3;word-break:break-word}
+  .camp-card .cd{font-size:12px;opacity:.9;margin-top:3px;line-height:1.35;word-break:break-word}
+  .camp-card .ct{display:inline-block;margin-top:4px;font-size:12px;color:#fecaca;font-weight:700}
+  .camp-card .cp{font-weight:800;font-size:16px;white-space:nowrap;background:#fff;color:#7c2d12;border-radius:20px;padding:5px 12px}
+  .camp-card.out{opacity:.5}
+
+  .camp-card{width:100%;font:inherit;text-align:left;cursor:pointer;border:1px solid rgba(255,255,255,.22)}
+  .camp-card:active{transform:scale(.98)}
+  .camp-card span{display:block}
+  .camp-card .cp{display:inline-block}
+  .camp-card .ct{display:inline-block}
+  .camp-card .cb{min-width:0;flex:1}
+
+  .cm-bg{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+  .cm{background:var(--c);color:var(--t);border:1px solid var(--border);border-radius:var(--radius);padding:20px;width:100%;max-width:420px;max-height:80vh;overflow:auto;box-shadow:var(--shadow)}
+  .cm-t{font-weight:800;font-size:18px;line-height:1.3;word-break:break-word}
+  .cm-p{font-weight:800;font-size:22px;color:var(--primary);margin:6px 0 10px}
+  .cm-out{color:var(--danger);font-weight:600;margin-bottom:8px}
+  .cm-l{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin:12px 0 6px;font-weight:700}
+  .cm ul{margin:0;padding-left:20px}
+  .cm li{margin:4px 0;line-height:1.4}
+  .cm-n{color:var(--text-muted);font-size:14px}
+  .cm-x{margin-top:18px;width:100%;min-height:44px;border:0;border-radius:10px;background:var(--primary);color:#fff;font-weight:600;cursor:pointer}
+
+  .camp-hero{border-radius:var(--radius);padding:18px;background:linear-gradient(135deg,#7c2d12 0%,#b45309 60%,#f59e0b 100%);box-shadow:0 10px 26px -10px rgba(245,158,11,.55)}
+  .camp-hero-t{font-weight:800;font-size:20px;color:#fff;line-height:1.3;word-break:break-word}
+  .camp-hero-p{font-weight:800;font-size:24px;color:#fff;margin-top:4px}
+  .camp-end{color:#fef3c7;font-size:14px;margin-top:4px}
+  .camp-out{display:inline-block;margin-top:8px;background:rgba(0,0,0,.35);color:#fecaca;font-weight:700;font-size:13px;border-radius:20px;padding:3px 10px}
+  .hscroll{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+  .hcard{flex:0 0 150px;scroll-snap-align:start;background:var(--c);border:1px solid var(--border);border-radius:var(--radius);padding:14px;display:flex;flex-direction:column;gap:8px;text-align:left;font:inherit;color:var(--t);cursor:pointer;box-shadow:var(--shadow-sm)}
+  .hcard:active{transform:scale(.98)}
+  .hq{align-self:flex-start;background:var(--primary);color:#fff;border-radius:20px;padding:2px 10px;font-weight:700;font-size:13px}
+  .hn{font-weight:600;font-size:15px;line-height:1.3;word-break:break-word}
+  .hp{color:var(--primary);font-weight:700;font-size:14px;margin-top:auto}
+
+  .camp-entry{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;border:0;border-radius:var(--radius);padding:18px 20px;margin-bottom:22px;background:linear-gradient(135deg,#7c2d12 0%,#b45309 60%,#f59e0b 100%);color:#fff;font:inherit;font-weight:800;font-size:17px;text-transform:uppercase;letter-spacing:.08em;cursor:pointer;box-shadow:0 10px 26px -10px rgba(245,158,11,.55);text-shadow:0 1px 3px rgba(0,0,0,.4)}
+  .camp-entry:active{transform:scale(.98)}
+  .camp-entry-n{font-size:13px;font-weight:600;letter-spacing:0;text-transform:none;opacity:.9}
+
   .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
   @media(min-width:520px){.grid{grid-template-columns:repeat(3,1fr);gap:14px}}
   .tile{position:relative;aspect-ratio:1/1;border:0;padding:0;border-radius:var(--radius);overflow:hidden;cursor:pointer;color:#fff;text-align:left;box-shadow:var(--shadow);background:var(--s1)}
@@ -36,7 +80,6 @@
   .tile .lbl{position:absolute;left:0;right:0;bottom:0;padding:12px;font-weight:700;font-size:clamp(13px,3.6vw,16px);line-height:1.25;text-transform:uppercase;letter-spacing:.04em;word-break:break-word;text-shadow:0 1px 4px rgba(0,0,0,.6)}
   .tile .cnt{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);color:#fff;border-radius:20px;padding:2px 9px;font-size:12px;font-weight:600}
 
-  /* ÜRÜN LİSTESİ */
   .bar{display:flex;align-items:center;gap:12px;margin-bottom:14px}
   .bar h2{margin:0;font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;word-break:break-word}
 
@@ -100,6 +143,8 @@
 
   let DATA = [];
 
+  const isCamp = c => /kampanya/i.test(c);
+
   function loadingUI() {
     $('#app').innerHTML = `<div class="grid">${Array.from({length:6}, () => '<div class="sk"></div>').join('')}</div>`;
   }
@@ -115,12 +160,10 @@
     const s = String(src || '').trim();
     return /^data:image\/(png|jpeg|gif|webp|x-icon);base64,[A-Za-z0-9+/=]+$/.test(s) ? s : '';
   }
-  /* Sunucu, formül enjeksiyonunu önlemek için =,+,-,@ ile başlayan metnin başına ' ekler; burada geri alınır */
   function clean(v) {
     return String(v ?? '').trim().replace(/^'(?=[=+\-@])/, '');
   }
 
-  /* Kategori adına göre emoji ve renk (görsel yoksa) */
   function catEmoji(name) {
     const n = name.toLocaleLowerCase('tr');
     const map = [
@@ -161,7 +204,8 @@
         price: parsePrice(r['Fiyat']),
         out: /tükendi/i.test(String(r['Durum'] || '')),
         img: safeImg(r['Görsel']),
-        opts: clean(r['Seçenekler'])
+        opts: clean(r['Seçenekler']),
+        end: clean(r['Son Tarih'])
       })).filter(r => r.name && r.price !== null);
       if (!rows.length) throw new Error('Menüde gösterilecek ürün bulunamadı.');
       DATA = rows;
@@ -180,10 +224,98 @@
     return map;
   }
 
-  /* Ana ekran: kategori kareleri */
+  const fmtD = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? `${m[3]}.${m[2]}.${m[1]}` : ''; };
+
+  function parseParts(opts) {
+    return (opts || '').split(' + ').map(x => x.trim()).filter(Boolean).map(x => {
+      const m = /^(\d+)\s*x\s+(.*)$/i.exec(x);
+      return { qty: m ? +m[1] : 1, name: (m ? m[2] : x).trim() };
+    });
+  }
+
+  function campHTML(items) {
+    return `<section class="camp-sec">
+      <div class="camp-h">🎁 Kampanyalar</div>
+      ${items.map(p => `
+        <button type="button" class="camp-card${p.out ? ' out' : ''}" data-p="${DATA.indexOf(p)}">
+          <span class="cb">
+            <span class="cn">${E(p.name)}</span>
+            ${p.end ? `<span class="cd">Son tarih: ${E(fmtD(p.end))}</span>` : '<span class="cd">Süresiz</span>'}
+            ${p.out ? '<span class="ct">Tükendi</span>' : ''}
+          </span>
+          <span class="cp">${fmt(p.price)}</span>
+        </button>`).join('')}
+    </section>`;
+  }
+
+  function campEntryHTML(n) {
+    return `<button type="button" class="camp-entry">
+      <span>🎁 Kampanyalar</span>
+      <span class="camp-entry-n">${n} kampanya ›</span>
+    </button>`;
+  }
+
+  function renderCampList() {
+    const g = groups();
+    const items = g.get([...g.keys()].find(isCamp) || '') || [];
+    $('#app').innerHTML = items.length
+      ? campHTML(items)
+      : '<div class="state"><p>Şu an geçerli kampanya yok.</p></div>';
+  }
+
+  function renderCamp(i) {
+    const p = DATA[i];
+    if (!p || !isCamp(p.cat)) { location.hash = ''; return; }
+    const pr = n => DATA.find(x => x.name === n && !isCamp(x.cat));
+    const parts = parseParts(p.opts);
+    $('#app').innerHTML = `
+      <div class="camp-hero">
+        <div class="camp-hero-t">🎁 ${E(p.name)}</div>
+        <div class="camp-hero-p">${fmt(p.price)}</div>
+        <div class="camp-end">${p.end ? 'Son tarih: <b>' + E(fmtD(p.end)) + '</b>' : 'Süresiz'}</div>
+        ${p.out ? '<div class="camp-out">Şu an tükendi</div>' : ''}
+      </div>
+      <div class="bar" style="margin:18px 0 10px;"><h2>Kampanya içeriği</h2></div>
+      <div class="hscroll">
+        ${parts.map(x => {
+          const prod = pr(x.name);
+          return `<button type="button" class="hcard" data-ix="${prod ? DATA.indexOf(prod) : -1}">
+            <span class="hq">${x.qty}x</span>
+            <span class="hn">${E(x.name)}</span>
+            ${prod ? `<span class="hp">${fmt(prod.price)}</span>` : ''}
+          </button>`;
+        }).join('') || '<div class="muted">İçerik bilgisi yok</div>'}
+      </div>`;
+  }
+
+  function openItem(p) {
+    if (!p) return;
+    const bg = document.createElement('div');
+    bg.className = 'cm-bg';
+    bg.innerHTML = `<div class="cm" role="dialog" aria-modal="true">
+      <div class="cm-t">${E(p.name)}</div>
+      <div class="cm-p">${fmt(p.price)}</div>
+      ${p.out ? '<div class="cm-out">Şu an tükendi</div>' : ''}
+      ${p.opts ? `<div class="cm-l">Seçenekler</div><div class="cm-n">${E(p.opts)}</div>` : ''}
+      <button type="button" class="cm-x">Kapat</button>
+    </div>`;
+    bg.onclick = e => { if (e.target === bg || e.target.classList.contains('cm-x')) bg.remove(); };
+    document.body.appendChild(bg);
+  }
+
+  $('#app').addEventListener('click', e => {
+    if (e.target.closest('.camp-entry')) { location.hash = 'kl'; return; }
+    const c = e.target.closest('.camp-card');
+    if (c) { location.hash = 'k' + c.dataset.p; return; }
+    const h = e.target.closest('.hcard');
+    if (h && +h.dataset.ix >= 0) openItem(DATA[+h.dataset.ix]);
+  });
+
   function renderHome() {
     const g = groups(), cats = [...g.keys()];
-    $('#app').innerHTML = `<div class="grid">${cats.map((c, i) => {
+    const campC = cats.find(isCamp);
+    const tiles = cats.map((c, i) => [c, i]).filter(([c]) => !isCamp(c));
+    $('#app').innerHTML = (campC ? campEntryHTML(g.get(campC).length) : '') + `<div class="grid">${tiles.map(([c, i]) => {
       const items = g.get(c);
       const withImg = items.find(p => p.img);
       const bg = withImg
@@ -194,11 +326,10 @@
     $('#app').querySelectorAll('.tile').forEach(b => b.onclick = () => { location.hash = 'c' + b.dataset.i; });
   }
 
-  /* Kategori ekranı: ürün listesi */
   function renderCat(i) {
     const g = groups(), cats = [...g.keys()], c = cats[i];
     if (c === undefined) { location.hash = ''; return; }
-    $('#app').innerHTML = `
+    const head = isCamp(c) ? campHTML(g.get(c)) : `
       <div class="bar"><h2>${E(c)}</h2></div>
       <div class="card">${g.get(c).map(p => `
         <div class="item${p.out ? ' out' : ''}">
@@ -211,6 +342,7 @@
           <div class="price">${fmt(p.price)}</div>
         </div>`).join('')}
       </div>`;
+    $('#app').innerHTML = head;
   }
 
   function goBack() { if (history.length > 1) history.back(); else location.hash = ''; }
@@ -218,8 +350,10 @@
   function show() {
     if (!DATA.length) return;
     const m = location.hash.match(/^#c(\d+)$/);
-    if (m) renderCat(+m[1]); else renderHome();
-    $('#hb').classList.toggle('hidden', !m);
+    const k = location.hash.match(/^#k(\d+)$/);
+    const kl = location.hash === '#kl';
+    if (k) renderCamp(+k[1]); else if (kl) renderCampList(); else if (m) renderCat(+m[1]); else renderHome();
+    $('#hb').classList.toggle('hidden', !(m || k || kl));
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
   window.addEventListener('hashchange', show);
